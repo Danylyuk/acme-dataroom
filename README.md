@@ -4,8 +4,6 @@
 «сейфів» (Data Rooms), у кожному — дерево папок і PDF-файлів з повним CRUD,
 опційним шифруванням at-rest і справжнім auth-бекендом.
 
-**🔗 Демо:** https://acmecorp.deepcloud.space
-
 ## Стек
 
 - **Frontend:** Vite + React 19 + TypeScript, Tailwind + shadcn/ui (Radix),
